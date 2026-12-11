@@ -1,0 +1,3 @@
+Taruh file pembaruan di folder ini (file .html atau .zip berisi index.html),
+lalu buka NPB NYELL.exe (atau klik tombol versi di pojok kanan atas aplikasi, lalu "Pasang pembaruan sekarang").
+File dipasang otomatis dan dipindah ke folder backup. File rusak dipindah ke folder ditolak.

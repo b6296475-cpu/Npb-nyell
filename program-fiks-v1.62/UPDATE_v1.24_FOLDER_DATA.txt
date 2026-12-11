@@ -1,0 +1,23 @@
+NPB NYELL - UPDATE v1.24
+========================
+
+Perubahan fitur folder data:
+- Pemulihan folder tersimpan otomatis saat aplikasi mulai.
+- Pemulihan diulang sampai 10 kali ketika host atau folder jaringan lambat siap.
+- Lokasi folder terakhir tidak dihapus hanya karena host belum merespons.
+- Folder yang sudah tersimpan tetap menjadi folder utama; gangguan jaringan sementara
+  ditampilkan sebagai kondisi menunggu, bukan dianggap sebagai folder belum dipilih.
+- Pemilihan folder baru tetap hanya diperlukan saat pertama kali, atau jika pengguna
+  memang memindahkan/mengganti lokasi folder.
+
+Pemasangan:
+1. Ekstrak ZIP.
+2. Salin folder app dari paket ini untuk menggantikan folder app lama.
+3. Jangan hapus folder backup, data konfigurasi aplikasi, atau folder data bersama.
+4. Jalankan kembali NPB_NYELL.exe.
+
+Catatan:
+- File EXE tidak diubah. Penyimpanan path permanen pada aplikasi EXE tetap menggunakan
+  konfigurasi host yang sudah tersedia di versi sebelumnya.
+- Pada browser biasa, izin akses folder tetap mengikuti kebijakan keamanan browser;
+  browser dapat meminta izin ulang setelah sesi ditutup.

@@ -1,0 +1,715 @@
+[2026-11-09 06:07:57] Mulai: NPB NYELL, versi v1.1, port 47831
+[2026-11-09 06:08:00] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 09:22:17] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.2-LOGIN.zip (v1.1 -> v1.2)
+[2026-11-09 09:22:17] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.2-LOGIN.zip / Versi: v1.1  ->  v1.2
+[2026-11-09 09:22:20] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:22:21] [halaman/warn] LOGIN: akun bawaan admin dibuat (admin/admin123) - wajib diganti
+[2026-11-09 09:22:36] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 09:23:02] [halaman/info] SANDI ganti: admin
+[2026-11-09 09:23:58] [halaman/info] USER tambah: galih (admin)
+[2026-11-09 09:24:02] [halaman/info] LOGOUT: admin
+[2026-11-09 09:24:08] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-09 09:24:12] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-09 09:24:24] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 09:24:30] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 09:24:45] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:24:51] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 09:25:07] [halaman/warn] USER hapus: galih
+[2026-11-09 09:27:17] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 09:29:28] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:29:49] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:29:55] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 09:29:58] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 09:31:05] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:31:19] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:31:20] [halaman/warn] LOGIN: akun bawaan admin dibuat (admin/admin123) - wajib diganti
+[2026-11-09 09:31:34] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-09 09:31:47] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 09:31:52] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:31:57] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 09:33:49] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:33:53] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 09:35:24] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-09 09:35:28] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:03:09] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.3.zip (v1.2 -> v1.3)
+[2026-11-09 10:03:09] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.3.zip / Versi: v1.2  ->  v1.3
+[2026-11-09 10:03:10] Mulai: NPB NYELL, versi v1.3, port 47831
+[2026-11-09 10:03:28] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:03:31] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 10:05:00] Mulai: NPB NYELL, versi v1.3, port 47831
+[2026-11-09 10:05:22] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 10:05:37] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:05:55] [halaman/info] SANDI ganti: admin
+[2026-11-09 10:07:20] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 10:40:26] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.4.zip (v1.3 -> v1.4)
+[2026-11-09 10:40:26] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.4.zip / Versi: v1.3  ->  v1.4
+[2026-11-09 10:40:27] Mulai: NPB NYELL, versi v1.4, port 47831
+[2026-11-09 10:40:29] [halaman/info] MIGRASI: daftar pengguna dipindah data\pengguna.json ke akun\pengguna.json
+[2026-11-09 10:40:34] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:40:36] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 10:41:05] Mulai: NPB NYELL, versi v1.4, port 47831
+[2026-11-09 10:41:09] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:41:19] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 10:41:48] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-09 10:42:16] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (1 pengguna)
+[2026-11-09 10:43:12] Mulai: NPB NYELL, versi v1.4, port 47831
+[2026-11-09 10:43:17] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:43:40] [halaman/info] SANDI ganti: admin
+[2026-11-09 10:43:49] Mulai: NPB NYELL, versi v1.4, port 47831
+[2026-11-09 10:43:50] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (1 pengguna)
+[2026-11-09 10:43:53] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 10:43:57] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 10:44:00] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 10:44:07] Mulai: NPB NYELL, versi v1.4, port 47831
+[2026-11-09 10:44:12] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 11:20:30] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.5.zip (v1.4 -> v1.5)
+[2026-11-09 11:20:30] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.5.zip / Versi: v1.4  ->  v1.5
+[2026-11-09 11:20:31] Mulai: NPB NYELL, versi v1.5, port 47831
+[2026-11-09 11:20:43] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 11:38:23] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.6.zip (v1.5 -> v1.6)
+[2026-11-09 11:38:23] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.6.zip / Versi: v1.5  ->  v1.6
+[2026-11-09 11:38:24] Mulai: NPB NYELL, versi v1.6, port 47831
+[2026-11-09 11:38:31] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 11:45:49] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.7.zip (v1.6 -> v1.7)
+[2026-11-09 11:45:49] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.7.zip / Versi: v1.6  ->  v1.7
+[2026-11-09 11:45:50] Mulai: NPB NYELL, versi v1.7, port 47831
+[2026-11-09 11:45:55] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 11:46:50] [halaman/info] LOGOUT: admin
+[2026-11-09 11:47:02] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 11:47:06] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-09 11:47:10] [halaman/info] LOGOUT: admin
+[2026-11-09 11:47:13] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 11:47:14] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 11:47:14] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 11:47:14] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-09 11:47:14] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:10:42] Mulai: NPB NYELL, versi v1.7, port 47831
+[2026-11-10 20:10:45] [halaman/warn] LOGIN: akun bawaan admin dibuat (admin/admin123) - wajib diganti
+[2026-11-10 20:11:05] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:11:13] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:11:20] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:12:01] Mulai: NPB NYELL, versi v1.7, port 47831
+[2026-11-10 20:12:15] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:12:22] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:13:09] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 20:15:39] Mulai: NPB NYELL, versi v1.7, port 47831
+[2026-11-11 20:15:57] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 20:16:05] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 20:27:56] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.8.zip (v1.7 -> v1.8)
+[2026-11-10 20:27:56] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.8.zip / Versi: v1.7  ->  v1.8
+[2026-11-10 20:27:59] Mulai: NPB NYELL, versi v1.8, port 47831
+[2026-11-10 20:28:12] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-10 20:28:53] [halaman/info] SANDI ganti: admin
+[2026-11-10 20:29:12] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 20:29:59] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 20:33:10] Mulai: NPB NYELL, versi v1.8, port 47831
+[2026-11-11 20:33:31] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 21:15:19] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.9.zip (v1.8 -> v1.9)
+[2026-11-10 21:15:19] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.9.zip / Versi: v1.8  ->  v1.9
+[2026-11-10 21:15:21] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-10 21:15:34] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 21:17:55] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-11 21:18:11] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 21:21:23] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-10 21:21:30] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-10 22:08:25] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.10.zip (v1.9 -> v1.10)
+[2026-11-10 22:08:25] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.10.zip / Versi: v1.9  ->  v1.10
+[2026-11-10 22:08:26] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:08:27] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:10:47] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:11:03] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:05] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:08] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:11] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:26] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:11:32] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:36] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:11:40] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 22:10:03] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:10:04] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 22:10:10] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 22:10:17] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-10 22:10:55] [halaman/info] USER tambah: galih (operator)
+[2026-11-11 22:12:57] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:13:10] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-10 22:11:27] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:11:29] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 22:11:38] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-10 22:11:45] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:11:46] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:14:19] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:14:24] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 22:12:48] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:12:49] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:15:21] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:17:04] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.10.zip (v1.10 -> v1.10)
+[2026-11-11 22:17:04] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.10.zip / Versi: v1.10  ->  v1.10
+[2026-11-11 22:17:07] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:17:16] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:17:20] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:17:29] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:20:36] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:20:45] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 22:20:50] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:21:00] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:35:43] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:50:56] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:51:00] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 22:51:09] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 22:51:34] [halaman/info] SYNC tarik: 1 pengguna dari folder data
+[2026-11-11 22:51:57] [halaman/info] SYNC impor: 1 pengguna dari file pengguna.json
+[2026-11-11 22:52:06] [halaman/info] SYNC simpan: 1 pengguna ke akun\pengguna.json
+[2026-11-11 22:52:27] [halaman/info] USER tambah: 1234 (operator)
+[2026-11-11 22:52:29] [halaman/info] SYNC simpan: 2 pengguna ke akun\pengguna.json
+[2026-11-10 22:51:16] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:51:17] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 22:51:37] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 22:51:45] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-10 22:51:50] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-10 22:51:53] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-10 22:52:22] ROLLBACK ke app-20261111-221704
+[2026-11-10 22:52:23] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:52:24] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 22:52:33] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-10 22:52:38] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-10 22:53:46] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 22:53:47] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 22:53:53] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-10 22:54:07] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 22:58:10] [halaman/info] LOGOUT: admin
+[2026-11-11 22:58:22] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:58:25] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:58:31] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:58:33] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:58:37] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 22:58:45] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-11 22:58:52] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 22:59:01] [halaman/info] LOGOUT: admin
+[2026-11-11 22:59:07] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 23:00:10] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-11 23:00:16] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 23:00:34] ROLLBACK ke __bawaan__
+[2026-11-11 23:00:35] Mulai: NPB NYELL, versi v1.1, port 47831
+[2026-11-11 23:00:38] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 23:00:49] Mulai: NPB NYELL, versi v1.1, port 47831
+[2026-11-11 23:01:00] ROLLBACK ke app-20261111-230034-sebelum-kembali
+[2026-11-11 23:01:01] Mulai: NPB NYELL, versi v1.10, port 47831
+[2026-11-10 23:58:39] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.11.zip (v1.10 -> v1.11)
+[2026-11-10 23:58:39] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.11.zip / Versi: v1.10  ->  v1.11
+[2026-11-10 23:58:45] Mulai: NPB NYELL, versi v1.11, port 47831
+[2026-11-10 23:58:55] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-10 23:59:07] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-10 23:59:10] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-10 23:59:14] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:01:17] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 00:03:51] Mulai: NPB NYELL, versi v1.11, port 47831
+[2026-11-12 00:05:28] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 00:05:31] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 00:07:04] Mulai: NPB NYELL, versi v1.11, port 47831
+[2026-11-11 00:06:53] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:07:07] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 00:35:25] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.12.zip (v1.11 -> v1.12)
+[2026-11-12 00:35:25] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.12.zip / Versi: v1.11  ->  v1.12
+[2026-11-12 00:35:26] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-12 00:35:43] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (2 pengguna)
+[2026-11-12 00:36:49] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 00:36:51] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:35:32] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-11 00:35:40] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-11 00:35:44] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-11 00:35:46] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 00:37:54] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:36:37] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-11 00:36:43] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-11 00:36:45] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:42:11] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-11 00:42:29] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-11 00:42:31] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:43:12] [halaman/warn] SYNC: 1 pengguna komputer ini digabung ke daftar folder akun (dijaga agar tidak hilang)
+[2026-11-11 00:43:12] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-11 00:43:13] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-11 00:44:24] [halaman/info] LOGOUT: galih
+[2026-11-11 00:44:39] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-11 00:44:48] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-11 00:45:11] [halaman/info] SYNC simpan: 3 pengguna ke akun\pengguna.json
+[2026-11-11 00:45:41] [halaman/info] SYNC impor: 3 pengguna dari file pengguna.json
+[2026-11-12 00:55:06] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-12 00:55:08] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-12 00:55:15] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 00:55:19] [halaman/info] LOGIN ok: galih (operator)
+[2026-11-12 00:55:24] [halaman/info] LOGOUT: galih
+[2026-11-12 00:55:28] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 00:55:53] [halaman/warn] USER hapus: 1234
+[2026-11-12 00:55:56] [halaman/warn] USER hapus: galih
+[2026-11-12 00:56:12] [halaman/info] USER tambah: Galih (operator)
+[2026-11-12 00:56:16] [halaman/info] LOGOUT: admin
+[2026-11-12 00:56:23] [halaman/info] LOGIN ok: Galih (operator)
+[2026-11-12 00:56:25] [halaman/info] LOGOUT: Galih
+[2026-11-12 00:56:29] [halaman/info] LOGIN ok: Galih (operator)
+[2026-11-12 00:56:31] [halaman/info] LOGOUT: Galih
+[2026-11-11 00:54:49] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-11 00:54:50] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-11 00:54:50] [halaman/warn] SYNC: 1 pengguna komputer ini digabung ke daftar folder akun (dijaga agar tidak hilang)
+[2026-11-11 00:54:54] [halaman/info] LOGIN ok: Galih (operator)
+[2026-11-11 00:55:05] [halaman/info] LOGOUT: Galih
+[2026-11-12 00:57:03] [halaman/info] LOGIN ok: Galih (operator)
+[2026-11-12 00:57:09] [halaman/info] LOGOUT: Galih
+[2026-11-12 00:57:14] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 00:57:23] [halaman/warn] USER hapus: Galih
+[2026-11-12 00:57:41] [halaman/info] SYNC simpan: 1 pengguna ke akun\pengguna.json
+[2026-11-12 00:57:42] [halaman/info] USER tambah: galih (admin)
+[2026-11-12 00:57:44] [halaman/info] SYNC simpan: 2 pengguna ke akun\pengguna.json
+[2026-11-12 00:57:46] [halaman/info] LOGOUT: admin
+[2026-11-12 00:57:50] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 00:58:04] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 00:58:09] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 01:01:40] Mulai: NPB NYELL, versi v1.12, port 47831
+[2026-11-12 01:01:51] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 01:42:03] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.13.zip (v1.12 -> v1.13)
+[2026-11-12 01:42:03] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.13.zip / Versi: v1.12  ->  v1.13
+[2026-11-12 01:42:04] Mulai: NPB NYELL, versi v1.13, port 47831
+[2026-11-12 01:42:14] [halaman/warn] SYNC: 1 pengguna komputer ini digabung ke daftar folder akun (dijaga agar tidak hilang)
+[2026-11-12 01:42:14] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-12 01:42:28] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 01:42:45] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 01:43:11] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 01:43:31] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 01:43:54] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 02:28:49] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.14.zip (v1.13 -> v1.14)
+[2026-11-12 02:28:49] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.14.zip / Versi: v1.13  ->  v1.14
+[2026-11-12 02:28:53] Mulai: NPB NYELL, versi v1.14, port 47831
+[2026-11-12 02:29:10] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 02:30:25] Mulai: NPB NYELL, versi v1.14, port 47831
+[2026-11-12 02:46:07] IFileOpenDialog gagal (0x80004002), memakai dialog lama
+[2026-11-12 04:19:50] Mulai: NPB NYELL, versi v1.16, port 47831
+[2026-11-12 04:20:08] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 04:20:17] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-12 04:20:26] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 04:20:39] [halaman/info] LOGOUT: galih
+[2026-11-12 04:20:48] Mulai: NPB NYELL, versi v1.16, port 47831
+[2026-11-12 04:22:55] Mulai: NPB NYELL, versi v1.16, port 47831
+[2026-11-12 04:22:59] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 04:23:08] [halaman/warn] USER hapus: 1234
+[2026-11-12 04:23:12] [halaman/info] SYNC simpan: 2 pengguna ke akun\pengguna.json
+[2026-11-12 04:23:32] [halaman/info] LOGOUT: galih
+[2026-11-12 04:39:11] Mulai: NPB NYELL, versi v1.16, port 47831
+[2026-11-12 04:39:16] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 04:39:18] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:18:43] [halaman/info] LOGOUT: galih
+[2026-11-12 05:19:42] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:28:56] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.17.zip (v1.16 -> v1.17)
+[2026-11-12 05:28:56] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.17.zip / Versi: v1.16  ->  v1.17
+[2026-11-12 05:28:57] Mulai: NPB NYELL, versi v1.17, port 47831
+[2026-11-12 05:29:03] [halaman/warn] SYNC: 1 pengguna komputer ini digabung ke daftar folder akun (dijaga agar tidak hilang)
+[2026-11-12 05:29:03] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-12 05:29:08] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:29:12] [halaman/info] LOGOUT: galih
+[2026-11-12 05:29:57] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 05:29:59] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:32:40] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.18.zip (v1.17 -> v1.18)
+[2026-11-12 05:32:48] Mulai: NPB NYELL, versi v1.18, port 47831
+[2026-11-12 05:33:03] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:33:08] [halaman/info] LOGOUT: galih
+[2026-11-12 05:33:13] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 05:33:16] [halaman/info] LOGOUT: galih
+[2026-11-11 07:00:15] Mulai: NPB NYELL, versi v1.18, port 47831
+[2026-11-11 07:00:17] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-11 07:00:23] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 07:37:30] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.19.zip (v1.18 -> v1.19)
+[2026-11-12 07:37:30] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.19.zip / Versi: v1.18  ->  v1.19
+[2026-11-12 07:37:32] Mulai: NPB NYELL, versi v1.19, port 47831
+[2026-11-12 07:37:49] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 07:39:29] [halaman/info] LOGOUT: galih
+[2026-11-12 14:03:50] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.20.zip (v1.19 -> v1.20)
+[2026-11-12 14:03:50] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.20.zip / Versi: v1.19  ->  v1.20
+[2026-11-12 14:03:52] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 14:04:15] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 16:15:55] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 16:16:00] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-12 16:16:04] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-12 16:16:10] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 16:16:19] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 16:16:30] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 16:16:36] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-12 16:21:04] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.20.zip (v1.20 -> v1.20)
+[2026-11-12 16:21:04] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.20.zip / Versi: v1.20  ->  v1.20
+[2026-11-12 16:21:04] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 16:21:10] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 17:33:29] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 17:33:31] [halaman/info] SYNC: daftar pengguna disamakan dengan akun\pengguna.json (3 pengguna)
+[2026-11-12 17:33:33] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 20:29:38] UPDATE berhasil dari NPB_NYELL_perbaikan_folder_v1.2.zip (v1.20 -> v1.2)
+[2026-11-12 20:29:38] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_perbaikan_folder_v1.2.zip / Versi: v1.20  ->  v1.2
+[2026-11-12 20:29:40] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-12 20:29:49] [halaman/info] halaman dibuka (cek layanan)
+[2026-11-12 20:30:00] Mulai: NPB NYELL, versi v1.2, port 47831
+[2026-11-12 20:30:06] [halaman/info] halaman dibuka (cek layanan)
+[2026-11-12 20:30:12] ROLLBACK ke app-20261112-202938
+[2026-11-12 20:30:13] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 20:30:24] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 21:08:43] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.21.zip (v1.20 -> v1.21)
+[2026-11-12 21:08:43] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.21.zip / Versi: v1.20  ->  v1.21
+[2026-11-12 21:08:44] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 21:09:53] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 21:10:08] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 21:10:17] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-12 21:10:25] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 21:10:35] [halaman/info] LOGOUT: admin
+[2026-11-12 21:13:09] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 21:13:12] ROLLBACK ke app-20261112-210843
+[2026-11-12 21:13:13] Mulai: NPB NYELL, versi v1.20, port 47831
+[2026-11-12 21:15:27] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.21.zip (v1.20 -> v1.21)
+[2026-11-12 21:15:27] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.21.zip / Versi: v1.20  ->  v1.21
+[2026-11-12 21:15:28] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 21:15:46] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 21:17:43] Mulai: NPB NYELL, versi v1.21, port 47831
+[2026-11-12 22:07:37] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 22:07:40] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.22.zip (v1.21 -> v1.22)
+[2026-11-12 22:07:46] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:07:55] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:08:06] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:08:54] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:08:59] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:09:04] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:09:37] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:21:38] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:21:47] Mulai: NPB NYELL, versi v1.22, port 47831
+[2026-11-12 22:47:01] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.23.zip (v1.22 -> v1.23)
+[2026-11-12 22:47:01] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.23.zip / Versi: v1.22  ->  v1.23
+[2026-11-12 22:47:02] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:47:24] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:53:48] UPDATE berhasil dari NPB-NYELL-UPDATE-v1.9.zip (v1.23 -> v1.9)
+[2026-11-12 22:53:48] PESAN: PEMBARUAN BERHASIL dipasang: / NPB-NYELL-UPDATE-v1.9.zip / Versi: v1.23  ->  v1.9
+[2026-11-12 22:53:50] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-12 22:54:07] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-12 22:54:18] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 22:54:28] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-12 22:54:32] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-12 22:54:48] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 22:54:49] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 22:55:00] Mulai: NPB NYELL, versi v1.9, port 47831
+[2026-11-12 22:55:26] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 22:55:32] ROLLBACK ke app-20261112-225348
+[2026-11-12 22:55:33] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:56:26] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-12 22:56:28] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-12 22:47:31] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:47:37] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:47:41] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:48:03] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 22:48:06] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 23:01:50] Mulai: NPB NYELL, versi v1.23, port 47831
+[2026-11-12 00:35:14] Mulai: NPB NYELL, versi v1.24, port 47831
+[2026-11-13 00:37:55] Mulai: NPB NYELL, versi v1.24, port 47831
+[2026-11-13 00:38:15] Mulai: NPB NYELL, versi v1.24, port 47831
+[2026-11-13 00:44:48] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.25.zip (v1.24 -> v1.25)
+[2026-11-13 00:44:48] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.25.zip / Versi: v1.24  ->  v1.25
+[2026-11-13 00:44:50] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-13 00:45:36] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-13 00:45:54] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-13 14:51:06] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-13 14:51:41] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 18:42:01] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-13 18:42:04] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-13 18:42:07] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 21:05:25] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-13 21:05:31] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 21:31:56] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.32.zip (v1.25 -> v1.32)
+[2026-11-13 21:31:56] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.32.zip / Versi: v1.25  ->  v1.32
+[2026-11-13 21:31:57] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-13 21:32:10] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 22:18:02] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.31.zip (v1.32 -> v1.31)
+[2026-11-13 22:18:02] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.31.zip / Versi: v1.32  ->  v1.31
+[2026-11-13 22:18:03] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-13 22:18:21] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 04:54:34] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-13 04:54:42] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 11:34:25] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 11:34:29] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-14 11:34:31] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-14 11:34:32] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 11:41:11] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 11:41:14] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 11:47:39] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 11:47:43] [halaman/warn] LOGIN GAGAL: galih34 (user tidak ada)
+[2026-11-14 11:47:48] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 12:08:55] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.25.zip (v1.31 -> v1.25)
+[2026-11-14 12:08:56] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.25.zip / Versi: v1.31  ->  v1.25
+[2026-11-14 12:08:57] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-14 12:09:13] Mulai: NPB NYELL, versi v1.25, port 47831
+[2026-11-14 12:09:17] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 12:09:48] ROLLBACK ke app-20261114-120855
+[2026-11-14 12:09:49] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 12:09:53] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 12:11:16] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 12:11:19] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 12:20:28] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 12:20:31] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 12:36:56] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 12:37:00] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 13:20:26] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 13:20:36] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 15:45:18] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 15:45:24] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 16:01:46] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.35.zip (v1.31 -> v1.35)
+[2026-11-14 16:01:46] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.35.zip / Versi: v1.31  ->  v1.35
+[2026-11-14 16:01:47] Mulai: NPB NYELL, versi v1.35, port 47831
+[2026-11-14 16:01:58] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 16:02:19] ROLLBACK ke app-20261114-160145
+[2026-11-14 16:02:20] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 16:02:32] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 16:34:04] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.36.zip (v1.31 -> v1.36)
+[2026-11-14 16:34:04] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.36.zip / Versi: v1.31  ->  v1.36
+[2026-11-14 16:34:06] Mulai: NPB NYELL, versi v1.36, port 47831
+[2026-11-14 16:34:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:03:35] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.37.zip (v1.36 -> v1.37)
+[2026-11-14 17:03:35] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.37.zip / Versi: v1.36  ->  v1.37
+[2026-11-14 17:03:36] Mulai: NPB NYELL, versi v1.37, port 47831
+[2026-11-14 17:03:50] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:09:56] Mulai: NPB NYELL, versi v1.37, port 47831
+[2026-11-14 17:10:23] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-14 17:10:25] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-14 17:10:29] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:12:56] Mulai: NPB NYELL, versi v1.37, port 47831
+[2026-11-14 17:13:41] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:13:49] ROLLBACK ke app-20261114-163404
+[2026-11-14 17:13:50] Mulai: NPB NYELL, versi v1.31, port 47831
+[2026-11-14 17:13:59] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:22:40] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.32.zip (v1.31 -> v1.32)
+[2026-11-14 17:22:40] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.32.zip / Versi: v1.31  ->  v1.32
+[2026-11-14 17:22:41] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-14 17:22:53] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:23:08] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-14 17:23:52] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:26:31] [halaman/info] LOGOUT: galih
+[2026-11-14 17:26:39] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-14 17:27:15] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-14 17:27:56] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:28:06] Mulai: NPB NYELL, versi v1.32, port 47831
+[2026-11-14 18:24:45] UPDATE berhasil dari UPDATE_v1.33_KKSO.zip (v1.32 -> v1.33)
+[2026-11-14 18:24:45] PESAN: PEMBARUAN BERHASIL dipasang: / UPDATE_v1.33_KKSO.zip / Versi: v1.32  ->  v1.33
+[2026-11-14 18:24:47] Mulai: NPB NYELL, versi v1.33, port 47831
+[2026-11-14 18:25:02] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-13 20:05:08] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.38.zip (v1.33 -> v1.38)
+[2026-11-13 20:05:08] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.38.zip / Versi: v1.33  ->  v1.38
+[2026-11-13 20:05:13] Mulai: NPB NYELL, versi v1.38, port 47831
+[2026-11-13 20:05:20] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 21:55:44] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.39.zip (v1.38 -> v1.39)
+[2026-11-14 21:55:44] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.39.zip / Versi: v1.38  ->  v1.39
+[2026-11-14 21:55:45] Mulai: NPB NYELL, versi v1.39, port 47831
+[2026-11-14 21:56:39] [halaman/warn] LOGIN GAGAL: galih (user tidak ada)
+[2026-11-14 21:56:50] [halaman/info] LOGIN ok: admin (admin)
+[2026-11-14 21:57:01] [halaman/info] SYNC impor: 3 pengguna dari file pengguna.json
+[2026-11-15 06:37:44] Mulai: NPB NYELL, versi v1.39, port 47831
+[2026-11-15 06:38:09] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 07:55:16] Mulai: NPB NYELL, versi v1.39, port 47831
+[2026-11-15 07:55:19] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:24:06] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.41.zip (v1.39 -> v1.41)
+[2026-11-15 09:24:06] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.41.zip / Versi: v1.39  ->  v1.41
+[2026-11-15 09:24:07] Mulai: NPB NYELL, versi v1.41, port 47831
+[2026-11-15 09:24:12] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:24:37] Mulai: NPB NYELL, versi v1.41, port 47831
+[2026-11-15 09:24:40] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:25:01] Mulai: NPB NYELL, versi v1.41, port 47831
+[2026-11-15 09:25:04] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:25:12] Mulai: NPB NYELL, versi v1.41, port 47831
+[2026-11-15 09:25:15] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-15 09:25:17] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:28:43] Mulai: NPB NYELL, versi v1.41, port 47831
+[2026-11-15 09:28:46] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 09:41:28] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.42.zip (v1.41 -> v1.42)
+[2026-11-15 09:41:28] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.42.zip / Versi: v1.41  ->  v1.42
+[2026-11-15 09:41:29] Mulai: NPB NYELL, versi v1.42, port 47831
+[2026-11-15 09:41:33] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 10:15:59] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.43.zip (v1.42 -> v1.43)
+[2026-11-15 10:16:00] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.43.zip / Versi: v1.42  ->  v1.43
+[2026-11-15 10:16:01] Mulai: NPB NYELL, versi v1.43, port 47831
+[2026-11-15 10:16:04] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 10:38:10] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.44.zip (v1.43 -> v1.44)
+[2026-11-15 10:38:10] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.44.zip / Versi: v1.43  ->  v1.44
+[2026-11-15 10:38:11] Mulai: NPB NYELL, versi v1.44, port 47831
+[2026-11-15 10:38:15] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 11:07:48] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.45.zip (v1.44 -> v1.45)
+[2026-11-15 11:07:48] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.45.zip / Versi: v1.44  ->  v1.45
+[2026-11-15 11:07:50] Mulai: NPB NYELL, versi v1.45, port 47831
+[2026-11-15 11:07:53] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-15 11:07:56] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 11:08:57] Mulai: NPB NYELL, versi v1.45, port 47831
+[2026-11-15 11:09:00] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-15 11:09:02] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-15 11:09:04] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 11:24:11] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.46.zip (v1.45 -> v1.46)
+[2026-11-15 11:24:11] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.46.zip / Versi: v1.45  ->  v1.46
+[2026-11-15 11:24:12] Mulai: NPB NYELL, versi v1.46, port 47831
+[2026-11-15 11:24:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 11:38:25] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.47.zip (v1.46 -> v1.47)
+[2026-11-15 11:38:25] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.47.zip / Versi: v1.46  ->  v1.47
+[2026-11-15 11:38:30] Mulai: NPB NYELL, versi v1.47, port 47831
+[2026-11-15 11:38:33] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 12:03:35] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.48.zip (v1.47 -> v1.48)
+[2026-11-15 12:03:35] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.48.zip / Versi: v1.47  ->  v1.48
+[2026-11-15 12:03:36] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-15 12:03:39] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 13:38:10] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.49.zip (v1.48 -> v1.49)
+[2026-11-15 13:38:10] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.49.zip / Versi: v1.48  ->  v1.49
+[2026-11-15 13:38:12] Mulai: NPB NYELL, versi v1.49, port 47831
+[2026-11-15 13:38:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-15 13:44:18] Mulai: NPB NYELL, versi v1.49, port 47831
+[2026-11-15 13:44:21] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 15:17:02] Mulai: NPB NYELL, versi v1.49, port 47831
+[2026-11-14 15:17:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 15:45:44] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.50.zip (v1.49 -> v1.50)
+[2026-11-14 15:45:44] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.50.zip / Versi: v1.49  ->  v1.50
+[2026-11-14 15:45:47] Mulai: NPB NYELL, versi v1.50, port 47831
+[2026-11-14 15:46:00] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:25:06] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.33.zip (v1.50 -> v1.33)
+[2026-11-14 17:25:06] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.33.zip / Versi: v1.50  ->  v1.33
+[2026-11-14 17:25:12] Mulai: NPB NYELL, versi v1.33, port 47831
+[2026-11-14 17:25:19] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-14 17:25:26] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:25:40] [halaman/info] LOGOUT: galih
+[2026-11-14 17:25:50] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 17:43:44] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.34.zip (v1.33 -> v1.34)
+[2026-11-14 17:43:44] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.34.zip / Versi: v1.33  ->  v1.34
+[2026-11-14 17:43:46] Mulai: NPB NYELL, versi v1.34, port 47831
+[2026-11-14 17:43:54] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 18:20:37] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.35.zip (v1.34 -> v1.35)
+[2026-11-14 18:20:37] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.35.zip / Versi: v1.34  ->  v1.35
+[2026-11-14 18:20:39] Mulai: NPB NYELL, versi v1.35, port 47831
+[2026-11-14 18:20:46] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 18:21:41] Mulai: NPB NYELL, versi v1.35, port 47831
+[2026-11-14 18:21:47] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 19:11:15] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.36.zip (v1.35 -> v1.36)
+[2026-11-14 19:11:15] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.36.zip / Versi: v1.35  ->  v1.36
+[2026-11-14 19:11:19] Mulai: NPB NYELL, versi v1.36, port 47831
+[2026-11-14 19:11:33] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 19:13:02] Mulai: NPB NYELL, versi v1.36, port 47831
+[2026-11-14 19:13:08] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 19:18:05] Mulai: NPB NYELL, versi v1.36, port 47831
+[2026-11-14 19:18:12] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 20:42:46] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.43.zip (v1.36 -> v1.43)
+[2026-11-14 20:42:46] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.43.zip / Versi: v1.36  ->  v1.43
+[2026-11-14 20:42:49] Mulai: NPB NYELL, versi v1.43, port 47831
+[2026-11-14 20:43:03] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-14 20:45:28] ROLLBACK ke app-20261115-133809
+[2026-11-14 20:45:29] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-14 20:46:02] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-16 07:00:39] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-16 07:00:43] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-16 09:49:04] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-16 09:49:08] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-19 03:32:05] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-19 03:32:11] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-19 16:14:03] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-19 16:14:08] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-20 14:56:53] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-20 14:56:57] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-20 14:56:58] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-20 16:16:00] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-20 16:16:03] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 12:50:45] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-21 12:50:49] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 13:00:30] Mulai: NPB NYELL, versi v1.48, port 47831
+[2026-11-21 13:00:34] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 16:15:01] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.53.zip (v1.48 -> v1.53)
+[2026-11-21 16:15:01] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.53.zip / Versi: v1.48  ->  v1.53
+[2026-11-21 16:15:04] Mulai: NPB NYELL, versi v1.53, port 47831
+[2026-11-21 16:15:45] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-21 16:15:47] [halaman/warn] LOGIN GAGAL: admin (sandi salah)
+[2026-11-21 16:15:55] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 16:39:23] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.54.zip (v1.53 -> v1.54)
+[2026-11-21 16:39:23] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.54.zip / Versi: v1.53  ->  v1.54
+[2026-11-21 16:39:25] Mulai: NPB NYELL, versi v1.54, port 47831
+[2026-11-21 16:41:04] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 17:26:40] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.55.zip (v1.54 -> v1.55)
+[2026-11-21 17:26:40] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.55.zip / Versi: v1.54  ->  v1.55
+[2026-11-21 17:26:41] Mulai: NPB NYELL, versi v1.55, port 47831
+[2026-11-21 17:27:09] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 18:04:01] Mulai: NPB NYELL, versi v1.55, port 47831
+[2026-11-21 18:07:19] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 18:44:02] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.56.zip (v1.55 -> v1.56)
+[2026-11-21 18:44:02] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.56.zip / Versi: v1.55  ->  v1.56
+[2026-11-21 18:44:04] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-21 18:44:34] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-21 18:45:12] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 18:45:18] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-21 18:45:38] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-21 18:45:45] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-22 07:14:22] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-22 07:14:26] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-22 11:10:03] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-22 11:10:07] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-23 08:24:55] Mulai: NPB NYELL, versi v1.56, port 47831
+[2026-11-23 08:25:00] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-23 10:30:21] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.57.zip (v1.56 -> v1.57)
+[2026-11-23 10:30:21] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.57.zip / Versi: v1.56  ->  v1.57
+[2026-11-23 10:30:22] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-23 10:30:25] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-23 10:30:45] [halaman/info] LOGOUT: galih
+[2026-11-23 10:42:37] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-23 10:42:48] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-26 05:44:04] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-26 05:44:13] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-28 14:12:56] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-28 14:13:00] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 06:47:05] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-29 06:57:00] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-29 06:57:01] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-29 06:57:02] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 06:57:41] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-29 06:57:44] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 07:33:13] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-29 07:33:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 07:48:06] Mulai: NPB NYELL, versi v1.57, port 47831
+[2026-11-29 08:21:14] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.58.zip (v1.57 -> v1.58)
+[2026-11-29 08:21:14] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.58.zip / Versi: v1.57  ->  v1.58
+[2026-11-29 08:21:17] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 08:21:22] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 09:27:19] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 09:27:22] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 10:17:43] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 10:17:47] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 11:08:19] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.58 (1).zip (v1.58 -> v1.58)
+[2026-11-29 11:08:19] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.58 (1).zip / Versi: v1.58  ->  v1.58
+[2026-11-29 11:08:20] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 11:09:24] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 11:09:31] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-29 11:29:44] UPDATE ditolak UPDATE_FILTER_LINE00_BAT.zip: ZIP tidak berisi index.html / .html
+[2026-11-29 11:29:44] PESAN: Pembaruan GAGAL dipasang. /  / UPDATE_FILTER_LINE00_BAT.zip: ZIP tidak berisi index.html / .html /  / File dipindah ke update\ditolak. Aplikasi lama tetap dipakai.
+[2026-11-29 11:29:47] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 11:33:23] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-29 11:33:27] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-29 11:33:28] [halaman/warn] LOGIN GAGAL: galih (sandi salah)
+[2026-11-29 11:33:30] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-30 05:43:17] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-30 05:43:32] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-30 06:04:34] Mulai: NPB NYELL, versi v1.58, port 47831
+[2026-11-30 06:04:39] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-30 06:45:36] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.59.zip (v1.58 -> v1.59)
+[2026-11-30 06:45:45] Mulai: NPB NYELL, versi v1.59, port 47831
+[2026-11-30 06:45:51] [halaman/info] LOGIN ok: galih (admin)
+[2026-11-30 07:14:59] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.60.zip (v1.59 -> v1.60)
+[2026-11-30 07:14:59] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.60.zip / Versi: v1.59  ->  v1.60
+[2026-11-30 07:15:00] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-11-30 07:15:11] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-05 03:46:15] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-05 03:46:21] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-05 15:10:19] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-05 15:10:23] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-06 06:20:50] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-06 06:20:55] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-06 10:03:59] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-06 10:04:03] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-07 06:14:09] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-07 06:14:14] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-07 07:36:05] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-07 07:36:08] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-07 09:08:11] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-07 09:08:16] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-07 03:34:23] Mulai: NPB NYELL, versi v1.60, port 47831
+[2026-12-07 03:34:39] [halaman/error] Uncaught ReferenceError: npbOpen is not defined @file:///C:/Users/Wiin%20%2010000/AppData/Local/JadwalSync/app/index.html?npb=47831:24858c63e11327312756d0d01975c88a:1641
+[2026-12-07 03:34:46] [halaman/info] LOGIN ok: galih (admin)
+[2026-12-09 00:47:07] UPDATE berhasil dari NPB_NYELL_UPDATE_v1.61.zip (v1.60 -> v1.61)
+[2026-12-09 00:47:07] PESAN: PEMBARUAN BERHASIL dipasang: / NPB_NYELL_UPDATE_v1.61.zip / Versi: v1.60  ->  v1.61
+[2026-12-09 00:47:09] Mulai: NPB NYELL, versi v1.61, port 47831
+[2026-12-09 00:47:27] [halaman/info] LOGIN ok: galih (admin)

@@ -1,0 +1,26 @@
+UPDATE OTOMATIS FILTER PLU LINE 00 - PROGRAM FIKS
+
+FUNGSI
+BAT ini membaca daftar PLU dari Excel (.xlsx), lalu langsung mengganti daftar PLU bawaan di logika Program Fiks. BAT TIDAK hanya membuat CSV.
+
+CARA PAKAI
+1. Ekstrak ZIP paket BAT ini ke satu folder.
+2. Pastikan Program Fiks sudah diekstrak dari ZIP dan tidak sedang dibuka/dijalankan.
+3. Jalankan UPDATE_FILTER_LINE00.bat.
+4. Pilih file Excel (.xlsx) yang berisi kolom/header PLU pada SHEET PERTAMA.
+5. Pilih folder utama Program Fiks yang di dalamnya terdapat folder app. Contoh: D:\Program Fiks\ (di dalamnya ada app\index.html).
+6. Tunggu pesan UPDATE BERHASIL.
+7. Jalankan ulang atau refresh Program Fiks. Daftar PLU Excel langsung menjadi filter bawaan LINE 00.
+
+HASIL DAN KEAMANAN
+- Daftar PLU duplikat digabung otomatis.
+- Hanya PLU angka yang dimasukkan.
+- Filter berlaku pada hasil LINE 00, tidak mengubah filter PRODMAST/prdDD.
+- File app\index.html lama otomatis disalin menjadi index.html.backup-TANGGAL-JAM sebelum ditimpa.
+- Tidak membuat CSV perantara dan tidak perlu upload CSV lagi dari aplikasi.
+- Tidak memerlukan Microsoft Excel atau Python; menggunakan Windows PowerShell bawaan.
+
+PENTING
+- Pilih folder Program Fiks yang SUDAH DIEKSTRAK, bukan file ZIP.
+- Program harus memakai versi yang memiliki blok filter bawaan BUAH.xlsx (paket Program Fiks LINE 00 FILTER BUAH yang telah disiapkan). Jika blok itu tidak ditemukan, BAT berhenti tanpa menimpa file.
+- Jika Program Fiks sedang berjalan, tutup dahulu lalu jalankan BAT.
